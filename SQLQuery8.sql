@@ -1,0 +1,9 @@
+EXEC sp_help 'Department';
+EXEC sp_help 'Users';
+EXEC sp_help 'AI_Model';
+EXEC sp_help 'Prompt_Template';
+EXEC sp_help 'Tag';
+EXEC sp_help 'Prompt_Tag';
+EXEC sp_help 'Budget';
+EXEC sp_help 'Usage_Event';
+EXEC sp_help 'Violation';

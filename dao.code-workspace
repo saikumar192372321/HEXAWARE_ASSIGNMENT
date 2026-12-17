@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../dao"
+		},
+		{
+			"path": "../entity"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../main"
+		},
+		{
+			"path": "../sql"
+		},
+		{
+			"path": "../tests"
+		},
+		{
+			"path": "../util"
+		}
+	]
+}
